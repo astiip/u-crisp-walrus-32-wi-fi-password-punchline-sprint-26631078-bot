@@ -8,6 +8,7 @@ import os
 
 SETUP = "We hid the Wi-Fi password so well that even the router forgot it"
 SNAP = "now the whole house runs on one bar of spite."
+# The dash is U+2014, three bytes in UTF-8, counted inside the 114 bytes.
 DASH = "\u2014"
 
 
